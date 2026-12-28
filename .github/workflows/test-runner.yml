@@ -25,15 +25,15 @@ jobs:
       fail-fast: true
       matrix:
         php: [ 8.3, 8.4, 8.5 ]
-        laravel: [ 11.*, 12.* ]
+        laravel: [ 12.*, 13.* ]
         dependency-version: [ prefer-stable ]
         include:
+          # Laravel 13 uses Orchestra Testbench 11
+          - laravel: 13.*
+            testbench: 11.*
           # Laravel 12 uses Orchestra Testbench 10
           - laravel: 12.*
             testbench: 10.*
-          # Laravel 11 uses Orchestra Testbench 9
-          - laravel: 11.*
-            testbench: 9.*
     name: PHP ${{ matrix.php }} / L${{ matrix.laravel }} / ${{ matrix.dependency-version }}
 
     steps:

@@ -14,7 +14,7 @@ This package contains all common non-opinionated code that is used in our Eclips
 ## Requirements
 
 - PHP 8.3 / 8.4 / 8.5
-- Laravel 11 / 12
+- Laravel 12 / 13
 - Filament 5
 - Laravel Scout
 

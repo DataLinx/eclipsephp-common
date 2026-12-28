@@ -46,6 +46,8 @@ tooling:
     service: appserver
   composer:
     service: appserver
+  npm:
+    service: appserver
   test:
     service: appserver
     description: Run tests

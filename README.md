@@ -42,6 +42,13 @@ the [DataLinx PHP package template](https://github.com/DataLinx/php-package-temp
 2. Our [Filament app development docs](https://datalinx.github.io/eclipsephp-app/) will also be helpful.
 3. Any PRs will generally need to adhere to these before being merged.
 
+#### Repo setup
+
+This repo is checked against DataLinx's standard setup items with the `datalinx-repo-setup` AI agent skill. See
+[docs/repo-setup.md](docs/repo-setup.md) for the current status. Ask your agent "what's set up in this repo and
+what isn't?" for a live report, or "set up <item>" to set up an item. Skipped items and the repo type are stored in
+`.ai/repo-setup.json`.
+
 #### Requirements
 
 See [here](https://datalinx.github.io/eclipsephp-app/introduction/requirements.html).

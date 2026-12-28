@@ -1,34 +1,38 @@
 # Path-based git attributes
 # https://www.kernel.org/pub/software/scm/git/docs/gitattributes.html
 
+# Detect text files automatically, store them with LF line endings and check them out with LF on every OS
 * text=auto eol=lf
 
-*.blade.php diff=html
+# Language-aware diffs: hunk headers name the changed rule, tag, heading, class or function
 *.css diff=css
 *.html diff=html
 *.md diff=markdown
 *.php diff=php
+# Blade templates are mostly HTML. Keep this below "*.php", because the later line wins
+*.blade.php diff=html
+*.sh diff=bash
 
 # Ignore all development content with "export-ignore".
+# 1. Keep lines sorted alphabetically
+# 2. Always add the leading slash, so the path is relative to the repo root
 /.ai export-ignore
 /.aiassistant export-ignore
-/.github export-ignore
-/.husky export-ignore
-/docs export-ignore
-/env export-ignore
-/tests export-ignore
-/workbench export-ignore
-
 /.aiignore export-ignore
 /.editorconfig export-ignore
 /.gitattributes export-ignore
+/.github export-ignore
 /.gitignore export-ignore
+/.husky export-ignore
 /.lando.dist.yml export-ignore
-/.php-cs-fixer.dist.php export-ignore
 /AGENTS.md export-ignore
-/commitlint.config.js export-ignore
-/package.json export-ignore
-/package-lock.json export-ignore
-/phpunit.xml.dist export-ignore
 /README.md export-ignore
+/commitlint.config.js export-ignore
+/docs export-ignore
+/env export-ignore
+/package-lock.json export-ignore
+/package.json export-ignore
+/phpunit.xml.dist export-ignore
 /testbench.yaml export-ignore
+/tests export-ignore
+/workbench export-ignore
